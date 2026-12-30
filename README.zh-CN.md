@@ -57,13 +57,12 @@ curl -fsSL https://geneloop.ai/install.sh | sh
 ## 问题反馈与建议
 
 - **GitHub Issues（主反馈中心）：** 前往 [Issues 列表](https://github.com/jingyio/geneloop-public-preview/issues) 查看已知问题，或点击右上角 `New issue` 按模板提交 **Bug 反馈** / **功能建议**。
-- **官方反馈邮箱：** [support@geneloop.ai](mailto:support@geneloop.ai)（适合手机端不方便登录 GitHub，或需附带隐私信息时使用）。
 
 > ⚠️ **安全提醒：** 在公开 Issue 中提交截图或日志前，请务必隐去您的个人 `API Key`、令牌及敏感文件信息。
 
 ## 加入用户社区
 
-- **微信交流群：** 访问官网 [geneloop.ai](https://geneloop.ai) 页脚点击「微信交流群」扫码加入（如遇群满或无法扫码，请联系 [support@geneloop.ai](mailto:support@geneloop.ai)）。
+- **微信交流群：** 访问官网 [geneloop.ai](https://geneloop.ai) 页脚点击「微信交流群」扫码加入。
 - **Discord 社区：** [discord.gg/b76zfjHkk6](https://discord.gg/b76zfjHkk6)（含公告、日常交流、Bug 反馈与功能建议频道）。
 
 ## 更多信息

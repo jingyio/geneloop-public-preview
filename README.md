@@ -53,14 +53,13 @@ curl -fsSL https://geneloop.ai/install.sh | sh
 ## Feedback & Issue Tracking
 
 - **Bug Reports & Feature Requests:** Browse existing items or submit a structured report in [GitHub Issues](https://github.com/jingyio/geneloop-public-preview/issues).
-- **Email Support:** [support@geneloop.ai](mailto:support@geneloop.ai) (ideal for mobile users or private details).
 
 > ⚠️ **Security Reminder:** Never include personal API keys, access tokens, or confidential files in public GitHub issues.
 
 ## Community
 
 - **Discord:** Join our community at [discord.gg/b76zfjHkk6](https://discord.gg/b76zfjHkk6) (`#announcements`, `#general`, `#bug-reports`, `#feature-requests`).
-- **WeChat Group (Chinese):** Scan the QR code from the footer on [geneloop.ai](https://geneloop.ai) (or email [support@geneloop.ai](mailto:support@geneloop.ai) if the group is full).
+- **WeChat Group (Chinese):** Scan the QR code from the footer on [geneloop.ai](https://geneloop.ai).
 
 ## Links & Changelog
 

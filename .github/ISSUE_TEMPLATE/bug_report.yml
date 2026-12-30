@@ -7,8 +7,6 @@ body:
     attributes:
       value: |
         > ⚠️ **Security Note / 安全提示:** Before submitting logs, error messages, or screenshots, please remove any personal `API Key`, access tokens, or sensitive private data.
-        >
-        > For private files or if you cannot sign in to GitHub, email us at `support@geneloop.ai`.
   - type: dropdown
     id: platform
     attributes:
