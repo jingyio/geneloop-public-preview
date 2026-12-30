@@ -1,0 +1,32 @@
+name: 功能建议 / Feature Request
+description: 提出新功能想法或体验改进建议 / Suggest a new feature or improvement
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 相关模块 / Scope
+      options:
+        - Web 网页端
+        - Desktop 桌面端
+        - DSH Plugin 插件端
+        - GenePool / 演化与复用机制
+        - 模型接入与 API 配置
+        - 其他 / General
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景或痛点 / Problem or Use Case
+      placeholder: 你在什么场景下觉得不够顺手，或者希望支持什么工作流？ / What workflow or pain point are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 期望的效果（选填）/ Proposed Solution (Optional)
+      placeholder: 你希望 GeneLoop 怎么实现或交互？ / How would you like GeneLoop to behave?
+    validations:
+      required: false
