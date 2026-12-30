@@ -18,6 +18,7 @@
   <a href="https://geneloop.ai/desktop.html">桌面端</a> ·
   <a href="https://geneloop.ai/plugin.html">DSH 插件</a> ·
   <a href="https://geneloop.ai/journal.html">研究与评测</a> ·
+  <a href="https://github.com/jingyio/geneloop-public-preview/issues">问题反馈</a> ·
   <a href="https://discord.gg/b76zfjHkk6">Discord</a>
 </p>
 
@@ -25,14 +26,14 @@
 
 **GeneLoop** 是一个面向真实任务的效率自进化智能体平台：它能从已完成任务的真实执行中自动沉淀并验证可复用的步骤，让后续相似任务直接复用已有能力，减少重复推理与等待。
 
-本仓库为 GeneLoop 官方**公开门面与反馈中心**，用于汇集各端入口、更新日志、Bug 反馈与功能建议（核心业务代码闭源维护）。
+本仓库为 GeneLoop 官方**公开门面与反馈中心**，用于汇集各端入口、Bug 反馈与功能建议（核心业务代码闭源维护）。
 
 ## 快速上手（三端入口）
 
 | 产品形态 | 适用场景 | 入口 / 下载 |
 | :--- | :--- | :--- |
 | **GeneLoop 网页端** | 无需安装客户端，打开浏览器即可直接体验 | [立即登录使用 →](https://geneloop.ai/login?theme=lattice) |
-| **GeneLoop 桌面端** | 直接在本地文件夹处理论文、表格、PPT 与视频，无需反复上传 | [桌面端页面 →](https://geneloop.ai/desktop.html) · [macOS（Apple 芯片）](https://geneloop.ai/downloads/desktop/macos-arm64) · [Windows（64 位）](https://geneloop.ai/downloads/desktop/windows-x64) |
+| **GeneLoop 桌面端** | 直接在本地文件夹处理论文、表格、PPT 与视频，无需反复上传 | [前往下载页 →](https://geneloop.ai/desktop.html) |
 | **GeneLoop 插件** | 为 DeepSeek Harness（`0.1.7–0.4.x`）提供本地验证复用能力 | [安装与使用说明 →](https://geneloop.ai/plugin.html) |
 
 > **桌面端首次启动提示：** 当前预览版安装包尚未代码签名。**macOS** 首次运行请右键点击 **GeneLoop Desktop** 并选择 **打开**；**Windows** 如弹出 SmartScreen 提示，请点击 **更多信息 → 仍要运行**。
@@ -67,7 +68,6 @@ curl -fsSL https://geneloop.ai/install.sh | sh
 
 ## 更多信息
 
-- **更新日志：** [CHANGELOG.md](./CHANGELOG.md)
 - **GenePool 能力池：** [geneloop.ai/genepool.html](https://geneloop.ai/genepool.html)
 - **研究与评测报告：** [geneloop.ai/journal.html](https://geneloop.ai/journal.html)
 - **信任与隐私说明：** [geneloop.ai/trust.html](https://geneloop.ai/trust.html)

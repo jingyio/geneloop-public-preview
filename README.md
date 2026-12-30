@@ -14,6 +14,7 @@
   <a href="https://geneloop.ai/desktop.html">Desktop</a> ·
   <a href="https://geneloop.ai/plugin.html">DSH Plugin</a> ·
   <a href="https://geneloop.ai/journal.html">Research</a> ·
+  <a href="https://github.com/jingyio/geneloop-public-preview/issues">Issues</a> ·
   <a href="https://discord.gg/b76zfjHkk6">Discord</a>
 </p>
 
@@ -21,14 +22,14 @@
 
 **GeneLoop** is a self-improving agent platform that learns verified, reusable procedures from real completed runs—so follow-up tasks reuse what already works instead of starting over from scratch.
 
-This repository is the official **public hub for downloads, release notes, bug reports, and feature requests** (core application source code is maintained privately).
+This repository is the official **public hub for downloads, bug reports, and feature requests** (core application source code is maintained privately).
 
 ## Get Started
 
 | Surface | Best For | Entry |
 | :--- | :--- | :--- |
 | **GeneLoop Web** | Run tasks directly in the browser with zero installation | [Open Web App →](https://geneloop.ai/login?theme=lattice) |
-| **GeneLoop Desktop** | Work directly on local folders (papers, spreadsheets, slides, videos) with native file access | [Download Page →](https://geneloop.ai/desktop.html) · [macOS (Apple Silicon)](https://geneloop.ai/downloads/desktop/macos-arm64) · [Windows (64-bit)](https://geneloop.ai/downloads/desktop/windows-x64) |
+| **GeneLoop Desktop** | Work directly on local folders (papers, spreadsheets, slides, videos) with native file access | [Download Desktop →](https://geneloop.ai/desktop.html) |
 | **GeneLoop Plugin** | Add verified step reuse to DeepSeek Harness (`0.1.7–0.4.x`) | [Install Guide →](https://geneloop.ai/plugin.html) |
 
 > **Desktop Preview Note:** Current desktop installers are unsigned preview builds. On **macOS**, right-click **GeneLoop Desktop** and choose **Open** on first launch; on **Windows**, click **More info → Run anyway** if SmartScreen prompts.
@@ -61,9 +62,8 @@ curl -fsSL https://geneloop.ai/install.sh | sh
 - **Discord:** Join our community at [discord.gg/b76zfjHkk6](https://discord.gg/b76zfjHkk6) (`#announcements`, `#general`, `#bug-reports`, `#feature-requests`).
 - **WeChat Group (Chinese):** Scan the QR code from the footer on [geneloop.ai](https://geneloop.ai).
 
-## Links & Changelog
+## More Links
 
-- **Changelog:** [CHANGELOG.md](./CHANGELOG.md)
 - **GenePool:** [geneloop.ai/genepool.html](https://geneloop.ai/genepool.html)
 - **Research & Benchmarks:** [geneloop.ai/journal.html](https://geneloop.ai/journal.html)
 - **Trust & Privacy:** [geneloop.ai/trust.html](https://geneloop.ai/trust.html)
