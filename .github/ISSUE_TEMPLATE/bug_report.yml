@@ -1,60 +1,60 @@
-name: Bug 反馈 / Bug Report
-description: 报告使用过程中遇到的问题或报错 / Report a bug or unexpected behavior
+name: Bug Report / Bug 反馈
+description: Report a bug or unexpected behavior / 报告使用过程中遇到的问题或报错
 title: "[Bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        > ⚠️ **安全提示 / Security Note：** 提交日志、报错信息或配置截图前，请务必隐去您的个人 `API Key`、令牌及敏感隐私内容。
+        > ⚠️ **Security Note / 安全提示:** Please remove any personal `API keys`, access tokens, or sensitive private files before posting logs or screenshots.
         >
-        > 如涉及隐私文件或不方便登录 GitHub，也可直接发邮件至 `support@geneloop.ai`。
+        > 提交日志、报错信息或配置截图前，请务必隐去您的个人 `API Key`、令牌及敏感隐私内容。如涉及隐私文件，也可直接发邮件至 `support@geneloop.ai`。
   - type: dropdown
     id: platform
     attributes:
-      label: 使用端 / Platform
-      description: 请选择遇到问题的具体客户端 / Select where the issue occurred
+      label: Platform / 使用端
+      description: Select where the issue occurred / 请选择遇到问题的具体客户端
       options:
-        - Web 网页端
-        - Desktop 桌面端 (macOS)
-        - Desktop 桌面端 (Windows)
-        - DSH Plugin 插件端 (macOS / Linux)
-        - DSH Plugin 插件端 (Windows)
+        - Web / 网页端
+        - Desktop (macOS) / 桌面端 (macOS)
+        - Desktop (Windows) / 桌面端 (Windows)
+        - DSH Plugin (macOS / Linux) / 插件端 (macOS / Linux)
+        - DSH Plugin (Windows) / 插件端 (Windows)
     validations:
       required: true
   - type: dropdown
     id: model_mode
     attributes:
-      label: 模型接入方式 / Model Setup
-      description: 请选择当前使用的模型接入方式 / Select your model configuration
+      label: Model Setup / 模型接入方式
+      description: Select your model configuration / 请选择当前使用的模型接入方式
       options:
-        - 官方免费额度 (Built-in Free Tier)
-        - 自定义 API Key / URL (BYOK)
-        - 不确定 / 其他 (Not sure / Other)
+        - Built-in Free Tier / 官方免费额度
+        - Custom API Key & URL (BYOK) / 自定义 API Key / URL
+        - Not sure / Other / 不确定 / 其他
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: 版本与环境（选填）/ Version & Environment (Optional)
-      placeholder: 例如：macOS 15 / Windows 11 / Chrome / 客户端或插件版本号
+      label: Version & Environment (Optional) / 版本与环境（选填）
+      placeholder: e.g. macOS 15 / Windows 11 / Chrome / Desktop or Plugin version
     validations:
       required: false
   - type: textarea
     id: description
     attributes:
-      label: 问题描述与复现步骤 / Description & Steps to Reproduce
-      description: 请描述您做了什么、看到了什么报错或异常，支持直接粘贴截图 / Describe what happened, steps to reproduce, and paste screenshots if helpful
+      label: Description & Steps to Reproduce / 问题描述与复现步骤
+      description: Describe what happened, steps to reproduce, and paste screenshots if helpful / 请描述您做了什么、看到了什么报错或异常，支持直接粘贴截图
       placeholder: |
-        1. 我在做什么操作...
-        2. 实际发生了什么（可粘贴报错信息或截图）...
-        3. 我期望的结果是...
+        1. What I was doing / 我在做什么操作...
+        2. What happened (error messages or screenshots) / 实际发生了什么（可粘贴报错或截图）...
+        3. What I expected / 我期望的结果是...
     validations:
       required: true
   - type: checkboxes
     id: security_check
     attributes:
-      label: 提交前确认 / Before Submitting
+      label: Before Submitting / 提交前确认
       options:
-        - label: 我已确认隐去个人 API Key、令牌及敏感隐私内容 / I have removed any personal API keys, tokens, or sensitive private data
+        - label: I have removed any personal API keys, tokens, or sensitive private data / 我已确认隐去个人 API Key、令牌及敏感隐私内容
           required: true
