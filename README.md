@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://geneloop.ai">
-    <img src="./assets/geneloop-banner.jpg" alt="GeneLoop — Agents shouldn't start from scratch twice." width="100%">
+    <img src="./assets/geneloop-banner.png" alt="GeneLoop — Agents shouldn't start from scratch twice." width="100%">
   </a>
 </p>
 
