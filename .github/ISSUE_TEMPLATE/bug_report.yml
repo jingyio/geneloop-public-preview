@@ -37,7 +37,7 @@ body:
     id: version
     attributes:
       label: 版本与环境（选填）/ Version & Environment (Optional)
-      placeholder: 例如：Desktop v0.4.1 / macOS 15.2 / Chrome 131 / Plugin v0.7.3
+      placeholder: 例如：macOS 15 / Windows 11 / Chrome / 客户端或插件版本号
     validations:
       required: false
   - type: textarea

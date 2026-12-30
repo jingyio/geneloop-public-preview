@@ -4,7 +4,7 @@ All notable public releases across **GeneLoop Web**, **GeneLoop Desktop**, and *
 
 ---
 
-## 2026-12 — Public Launch / 公开发布
+## 2026-12 — Public Preview / 公测发布
 
 ### GeneLoop Web
 - Open self-service registration with email verification (`https://geneloop.ai/register`).
