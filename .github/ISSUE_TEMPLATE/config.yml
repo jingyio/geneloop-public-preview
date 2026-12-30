@@ -5,7 +5,7 @@ contact_links:
     about: Chat with the team and community, ask questions, and follow announcements / 日常交流、使用答疑与新版本公告
   - name: Website & WeChat Group / 官网与微信交流群
     url: https://geneloop.ai
-    about: Scan the WeChat group QR code in the footer on geneloop.ai, or email support@geneloop.ai / 访问官网页脚点击「微信交流群」扫码加入，或发邮件至 support@geneloop.ai
+    about: "Scan the WeChat group QR code in the footer on geneloop.ai (or email support@geneloop.ai) / 访问官网页脚扫码加入微信交流群，或发邮件至 support@geneloop.ai"
   - name: Trust & Privacy / 信任与隐私说明
     url: https://geneloop.ai/trust.html
     about: Learn about data privacy, Online/Offline modes, and data controls / 了解数据隐私、在线/离线模式及撤回机制

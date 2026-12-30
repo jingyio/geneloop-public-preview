@@ -6,9 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        > ⚠️ **Security Note / 安全提示:** Please remove any personal `API keys`, access tokens, or sensitive private files before posting logs or screenshots.
+        > ⚠️ **Security Note / 安全提示:** Before submitting logs, error messages, or screenshots, please remove any personal `API Key`, access tokens, or sensitive private data.
         >
-        > 提交日志、报错信息或配置截图前，请务必隐去您的个人 `API Key`、令牌及敏感隐私内容。如涉及隐私文件，也可直接发邮件至 `support@geneloop.ai`。
+        > For private files or if you cannot sign in to GitHub, email us at `support@geneloop.ai`.
   - type: dropdown
     id: platform
     attributes:
@@ -29,15 +29,15 @@ body:
       description: Select your model configuration / 请选择当前使用的模型接入方式
       options:
         - Built-in Free Tier / 官方免费额度
-        - Custom API Key & URL (BYOK) / 自定义 API Key / URL
-        - Not sure / Other / 不确定 / 其他
+        - Custom API Key & Base URL (BYOK) / 自定义 API Key / URL
+        - Not sure / Other / 不确定或其他
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: Version & Environment (Optional) / 版本与环境（选填）
-      placeholder: e.g. macOS 15 / Windows 11 / Chrome / Desktop or Plugin version
+      placeholder: e.g. macOS 15 / Windows 11 / Chrome / client or plugin version（例如系统与客户端版本号）
     validations:
       required: false
   - type: textarea
@@ -46,9 +46,9 @@ body:
       label: Description & Steps to Reproduce / 问题描述与复现步骤
       description: Describe what happened, steps to reproduce, and paste screenshots if helpful / 请描述您做了什么、看到了什么报错或异常，支持直接粘贴截图
       placeholder: |
-        1. What I was doing / 我在做什么操作...
-        2. What happened (error messages or screenshots) / 实际发生了什么（可粘贴报错或截图）...
-        3. What I expected / 我期望的结果是...
+        1. What you were doing / 我在做什么操作...
+        2. What happened (paste error messages or screenshots) / 实际发生了什么（可粘贴报错信息或截图）...
+        3. What you expected / 我期望的结果是...
     validations:
       required: true
   - type: checkboxes

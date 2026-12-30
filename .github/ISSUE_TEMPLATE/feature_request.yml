@@ -11,9 +11,9 @@ body:
         - Web / 网页端
         - Desktop / 桌面端
         - DSH Plugin / 插件端
-        - GenePool / Reuse & Evolution / 演化与复用机制
-        - Model & API Setup / 模型接入与 API 配置
-        - General / Other / 其他
+        - GenePool / 演化与复用机制
+        - Model Setup & API / 模型接入与 API 配置
+        - General / 其他
     validations:
       required: true
   - type: textarea
