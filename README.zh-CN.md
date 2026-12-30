@@ -1,10 +1,8 @@
 <p align="center">
   <a href="https://geneloop.ai">
-    <img src="./assets/geneloop-icon.png" alt="GeneLoop" width="76" height="76">
+    <img src="./assets/geneloop-banner.jpg" alt="GeneLoop — 让经验成为可执行的能力" width="100%">
   </a>
 </p>
-
-<h1 align="center">GeneLoop</h1>
 
 <p align="center">
   <strong>让经验成为可执行的能力</strong>
